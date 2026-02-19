@@ -1,0 +1,144 @@
+<!doctype html>
+<html>
+  <head>
+    <title>PRIJAVA NA IT RADIONICU</title>
+    <style>
+      body {
+        background-image: url(slike/pozadina.png);
+        background-size: cover;
+        background-position: center;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .forma-container {
+        width: 400px;
+        margin: 50px auto;
+        padding: 30px;
+        border-radius: 20px;
+
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        color: white;
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="password"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        color: black;
+        border: none;
+      }
+
+      input[type="submit"] {
+        background: linear-gradient(135deg, #00f5ff, #0072ff);
+        border: none;
+        padding: 12px;
+        font-weight: bold;
+        border-radius: 10px;
+        transition: 0.3s;
+      }
+
+      input[type="submit"]:hover {
+        transform: scale(1.05);
+      }
+
+      h1 {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="forma-container">
+      <h1
+        style="
+          color: white;
+          font-family:
+            &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+            &quot;Trebuchet MS&quot;, sans-serif;
+          margin: 25px;
+        "
+      >
+        PRIJAVA NA IT RADIONICU
+      </h1>
+      <form>
+        <label for="username" id="username">Unesite ime</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Unesite ime"
+          required
+        />
+        <br />
+        <label for="email" id="email">Email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="npr.maida.comor02@gmail.com"
+          required
+        />
+        <br />
+        <label for="password" id="password">Lozinka:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Vasa lozinka"
+          required
+        />
+        <br />
+        <div class="radio-group">
+          <p>Odaberi svoje godine</p>
+          <input type="radio" name="age" value="0-25" id="option1" required />
+          <label for="option1">0-25</label>
+
+          <input type="radio" name="age" value="26-51" id="option2" />
+          <label for="option2">26-51</label>
+
+          <input type="radio" name="age" value="51+" id="option3" />
+          <label for="option3">51+</label>
+        </div>
+        <br />
+        <label for="pitanje">Zvanje:</label>
+        <br />
+        <select name="pitanje" id="pitanje">
+          <option value="zvanje">Srednjoškolac</option>
+          <option value="zvanje2">Bachelor</option>
+          <option value="zvanje3">Magistar</option>
+          <option value="zvanje4">Doktorat</option>
+        </select>
+        <label for="ustanova">Navedite ime fakulteta/srednje škole</label>
+        <input
+          type="text"
+          id="ustanova"
+          name="ustanova"
+          placeholder="Ime ustanove"
+          required
+        />
+        <br />
+        <label for="napomena"
+          >Navedite nešto o sebi/Zašto bi baš Vi trebali biti primljeni?</label
+        >
+        <br />
+        <textarea
+          name="Napoemena"
+          id="napomena"
+          cols="30"
+          rows="10"
+          placeholder="Ovdje dodaj..."
+        ></textarea>
+        <br />
+        <input type="submit" value="Pošalji prijavu" />
+      </form>
+    </div>
+  </body>
+</html>
